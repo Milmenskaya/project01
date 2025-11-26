@@ -1,7 +1,7 @@
-message ="Привет, студенты!"
+message ="Привет!"
 print(message)
 
-result = 2 + 2
+result = 3 - 2
 print(result)
 
 
